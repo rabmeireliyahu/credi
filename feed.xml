@@ -1117,5 +1117,14 @@
       <itunes:duration>00:00:33</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Hay que cuidarse de no saltar a un niño David Credi</title>
+      <description>¿Hay que cuidarse de no saltar a un niño David Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/%C2%BFHay%20que%20cuidarse%20de%20no%20saltar%20a%20un%20ni%C3%B1o%20David%20Credi.mp3" length="595628" type="audio/mpeg"/>
+      <guid isPermaLink="false">¿Hay que cuidarse de no saltar a un niño David Credi.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 07:53:01 -0000</pubDate>
+      <itunes:duration>00:00:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
