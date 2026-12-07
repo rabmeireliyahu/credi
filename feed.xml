@@ -1135,5 +1135,23 @@
       <itunes:duration>00:00:42</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Pirké Abot – Parte 1 (Perek 1 y 2) | Audiolibro completo</title>
+      <description>Audiolibro completo del libro "Pirké Abot" del Rab David Credi, narrado con su propia voz. Parte 1: Introducción, Perek 1 y Perek 2, mishná por mishná. Las enseñanzas de nuestros Sabios sobre el buen carácter, el estudio de la Torá, la humildad y el camino correcto en la vida, explicadas de forma clara y práctica para el día de hoy. Continúa en la Parte 2 (Perek 3 y 4). Voz generada con inteligencia artificial a partir de la voz del Rab, con su autorización.</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/Pirke_Abot_Parte_1_Perek_1-2.mp3" length="221385166" type="audio/mpeg"/>
+      <guid isPermaLink="false">Pirke_Abot_Parte_1_Perek_1-2.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 14:07:53 -0000</pubDate>
+      <itunes:duration>07:41:13</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Pirké Abot – Parte 2 (Perek 3 y 4) | Audiolibro completo</title>
+      <description>Segunda parte del audiolibro "Pirké Abot" del Rab David Credi, narrado con su propia voz. Perek 3 y Perek 4 completos, mishná por mishná: el temor del Cielo, el valor de cada persona, la importancia de cuidar las palabras y aprovechar cada momento en este mundo para prepararse para el Mundo Venidero. Si aún no escuchas la Parte 1 (Introducción, Perek 1 y 2), empieza por ahí. Voz generada con inteligencia artificial a partir de la voz del Rab, con su autorización.</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/Pirke_Abot_Parte_2_Perek_3-4.mp3" length="267815182" type="audio/mpeg"/>
+      <guid isPermaLink="false">Pirke_Abot_Parte_2_Perek_3-4.mp3</guid>
+      <pubDate>Mon, 07 Dec 2026 14:08:53 -0000</pubDate>
+      <itunes:duration>09:17:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
