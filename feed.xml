@@ -1198,5 +1198,14 @@
       <itunes:duration>00:00:50</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Que tan delicado es no regresar el libro con el que reze o estudie David Credi</title>
+      <description>¿Que tan delicado es no regresar el libro con el que reze o estudie David Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/%C2%BFQue%20tan%20delicado%20es%20no%20regresar%20el%20libro%20con%20el%20que%20reze%20o%20estudie%20David%20Credi.mp3" length="900908" type="audio/mpeg"/>
+      <guid isPermaLink="false">¿Que tan delicado es no regresar el libro con el que reze o estudie David Credi.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 07:28:52 -0000</pubDate>
+      <itunes:duration>00:00:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
