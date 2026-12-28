@@ -1279,5 +1279,14 @@
       <itunes:duration>00:00:32</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Se permite preguntarle a una mujer ¿Cómo estás David Credi</title>
+      <description>¿Se permite preguntarle a una mujer ¿Cómo estás David Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/%C2%BFSe%20permite%20preguntarle%20a%20una%20mujer%20%C2%BFC%C3%B3mo%20est%C3%A1s%20David%20Credi.mp3" length="734252" type="audio/mpeg"/>
+      <guid isPermaLink="false">¿Se permite preguntarle a una mujer ¿Cómo estás David Credi.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 07:02:18 -0000</pubDate>
+      <itunes:duration>00:00:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
