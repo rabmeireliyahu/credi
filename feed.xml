@@ -1297,5 +1297,14 @@
       <itunes:duration>00:01:00</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Si alguien compro algo espantoso o CARO que se le debe decir David Credi</title>
+      <description>¿Si alguien compro algo espantoso o CARO que se le debe decir David Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/%C2%BFSi%20alguien%20compro%20algo%20espantoso%20o%20CARO%20que%20se%20le%20debe%20decir%20David%20Credi.mp3" length="837164" type="audio/mpeg"/>
+      <guid isPermaLink="false">¿Si alguien compro algo espantoso o CARO que se le debe decir David Credi.mp3</guid>
+      <pubDate>Wed, 30 Dec 2026 10:18:43 -0000</pubDate>
+      <itunes:duration>00:00:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
