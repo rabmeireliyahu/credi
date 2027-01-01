@@ -1315,5 +1315,14 @@
       <itunes:duration>00:00:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>¿Siempre es necesario poner cubiertos en la mesa David Credi</title>
+      <description>¿Siempre es necesario poner cubiertos en la mesa David Credi</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-credi/%C2%BFSiempre%20es%20necesario%20poner%20cubiertos%20en%20la%20mesa%20David%20Credi.mp3" length="562604" type="audio/mpeg"/>
+      <guid isPermaLink="false">¿Siempre es necesario poner cubiertos en la mesa David Credi.mp3</guid>
+      <pubDate>Fri, 01 Jan 2027 08:31:13 -0000</pubDate>
+      <itunes:duration>00:00:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
